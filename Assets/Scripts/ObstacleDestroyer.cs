@@ -8,7 +8,7 @@ public class ObstacleDestroyer : MonoBehaviour
         
         if (obstacle != null)
         {
-            Destroy(obstacle.gameObject);
+            obstacle.ObjectPool.Release(obstacle);
         }
     }
 }
